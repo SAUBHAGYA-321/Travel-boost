@@ -3,6 +3,10 @@
 A full-stack solution to the "boost the tourism industry" problem statement: a unified
 marketplace where travelers discover and book hotels + experiences, small vendors list
 their properties directly, and an AI-style planner builds a day-wise itinerary automatically.
+## 🔴 Live Demo
+- **Frontend (Vercel):** https://travel-boost-wine.vercel.app/
+- **Backend (Render):** [yaha apna Render wala link daal de]
+- **Demo Login:** traveler@travelboost.com / password123
 
 ## Problem it solves
 - Tourists juggle separate apps/agents for hotels, transport, and activities → **one platform, one checkout.**
@@ -51,8 +55,7 @@ npm install
 npm run dev                # starts UI on http://localhost:5174
 ```
 
-Requires a MongoDB instance. For local development, install MongoDB Community Server
-and use `mongodb://127.0.0.1:27017/travelboost` in `backend/.env`.
+Uses MongoDB Atlas (Cloud) for production, local MongoDB for development. `mongodb://127.0.0.1:27017/travelboost` in `backend/.env`.
 
 ## Core API endpoints
 | Method | Route | Description |
